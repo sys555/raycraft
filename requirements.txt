@@ -55,6 +55,6 @@ minecraft_data
 gradio
 jinja2
 matplotlib
-minerl
+
 redis
 attrs

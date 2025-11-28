@@ -222,3 +222,6 @@ wandb/
 logs/*
 
 record/*
+
+# GPU MineStudio (copied from deepeyes, 54MB)
+MineStudio_gpu/
