@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(ln:*)",
+      "Bash(python3:*)",
+      "Bash(export PYTHONPATH=/mnt/shared-storage-user/leishanzhe/repo/raycraft:/mnt/shared-storage-user/leishanzhe/repo/raycraft/MineStudio_gpu:$PYTHONPATH:*)",
+      "Bash(python tests/test_resource_manager.py:*)",
+      "Bash(chmod:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
